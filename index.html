@@ -1,1 +1,138 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Pricing Plans</title><style>
 
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f4f8;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: #222;
+    }
+
+    .pricing-container {
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        flex-wrap: wrap;
+        gap: 25px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .pricing-box {
+        background-color: white;
+        padding: 30px 20px;
+        border-radius: 12px;
+        text-align: center;
+        flex: 1 1 280px;
+        max-width: 340px;
+        min-height: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .pricing-box h2 {
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .price {
+        font-size: 30px;
+        font-weight: bold;
+        color: #2563eb;
+        margin-bottom: 20px;
+    }
+
+    .pricing-box ul {
+        list-style: none;
+        line-height: 2;
+        margin-bottom: 25px;
+    }
+
+    .pricing-box button {
+        margin-top: auto;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        background-color: #2563eb;
+        color: white;
+        cursor: pointer;
+    }
+
+    .pricing-box button:hover {
+        background-color: #1d4ed8;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 25px 12px;
+        }
+
+        .pricing-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .pricing-box {
+            width: 100%;
+            max-width: 400px;
+        }
+    }
+
+</style>
+
+</head><body><h1>Our Pricing Plans</h1>
+
+<main class="pricing-container">
+
+    <section class="pricing-box">
+        <h2>Basic Plan</h2>
+        <p class="price">$9/month</p>
+        <ul>
+            <li>5 Projects</li>
+            <li>10 GB Storage</li>
+            <li>Email Support</li>
+        </ul>
+        <button>Choose Plan</button>
+    </section>
+
+    <section class="pricing-box">
+        <h2>Standard Plan</h2>
+        <p class="price">$19/month</p>
+        <ul>
+            <li>15 Projects</li>
+            <li>50 GB Storage</li>
+            <li>Priority Support</li>
+        </ul>
+        <button>Choose Plan</button>
+    </section>
+
+    <section class="pricing-box">
+        <h2>Premium Plan</h2>
+        <p class="price">$29/month</p>
+        <ul>
+            <li>Unlimited Projects</li>
+            <li>100 GB Storage</li>
+            <li>24/7 Support</li>
+        </ul>
+        <button>Choose Plan</button>
+    </section>
+
+</main>
+
+</body>
+</html>
